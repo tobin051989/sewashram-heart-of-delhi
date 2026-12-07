@@ -5,21 +5,33 @@ import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { FileText, Mail, Phone, Globe, Building, Copy, Check } from "lucide-react";
 import { useState } from "react";
 import donateQR from "@/assets/donate-qr-clean.png";
+import finFY201920 from "@/assets/financials/audited-financials-2019-2020.pdf.asset.json";
+import finFY202021 from "@/assets/financials/audited-financials-2020-2021.pdf.asset.json";
+import finFY202122 from "@/assets/financials/audited-financials-2021-2022.pdf.asset.json";
+import finFY202223 from "@/assets/financials/audited-financials-2022-2023.pdf.asset.json";
+import finFY202324 from "@/assets/financials/audited-financials-2023-2024.pdf.asset.json";
+import finFY202425 from "@/assets/financials/audited-financials-2024-2025.pdf.asset.json";
+import finFY202526 from "@/assets/financials/audited-financials-2025-2026.pdf.asset.json";
 
 const financialStatements = [
-  { year: "2024", url: "https://delhihouse.org/wp-content/uploads/2024/10/Delhi-House-Society-Audited-Financial-Statements-Year-Ended-March-31-2024.pdf" },
-  { year: "2023", url: "https://delhihouse.org/wp-content/uploads/2023/11/Delhi-House-Society-Audited-Financial-Statements-Year-Ended-March-31-2023.pdf" },
-  { year: "2022", url: "https://delhihouse.org/wp-content/uploads/2022/11/Delhi-House-Society-Audited-Financial-Statements-Year-Ended-March-31-2022.pdf" },
-  { year: "2021", url: "https://delhihouse.org/wp-content/uploads/2022/03/Delhi-House-Society-Audited-Financial-Statements-Year-Ended-March-31-2021.pdf" },
-  { year: "2020", url: "https://delhihouse.org/wp-content/uploads/2021/05/Delhi-House-Society-Audited-Financial-Statements-Year-Ended-March-31-2020.pdf" },
-  { year: "2019", url: "https://delhihouse.org/wp-content/uploads/2021/05/Delhi-House-Society-Audited-Financial-Statements-Year-Ended-March-31-2019.pdf" },
-  { year: "2018", url: "https://delhihouse.org/wp-content/uploads/2019/05/Delhi-House-Society-Audited-Financial-Statements-Year-Ended-March-31-2018.pdf" },
-  { year: "2017", url: "https://delhihouse.org/wp-content/uploads/2018/05/Delhi-House-Society-Audited-Financial-Statements-Year-Ended-March-31-2017.pdf" },
-  { year: "2016", url: "https://delhihouse.org/wp-content/uploads/2018/05/Delhi-House-Society-Audited-Financial-Statements-Year-Ended-March-31-2016.pdf" },
-  { year: "2015", url: "https://delhihouse.org/wp-content/uploads/2018/05/Delhi-House-Society-Audited-Financial-Statements-Year-Ended-March-31-2015.pdf" },
-  { year: "2014", url: "https://delhihouse.org/wp-content/uploads/2018/05/Delhi-House-Society-Audited-Financial-Statements-Year-Ended-March-31-2014.pdf" },
-  { year: "2013", url: "https://delhihouse.org/wp-content/uploads/2018/05/Delhi-House-Society-Audited-Financial-Statements-Year-Ended-March-31-2013.pdf" },
-  { year: "2012", url: "https://delhihouse.org/wp-content/uploads/2018/05/Delhi-House-Society-Audited-Financial-Statements-Year-Ended-March-31-2012.pdf" },
+  { year: "2025–26", url: finFY202526.url, file: "Delhi-House-Society-Audited-Financial-Statements-FY-2025-26.pdf" },
+  { year: "2024–25", url: finFY202425.url, file: "Delhi-House-Society-Audited-Financial-Statements-FY-2024-25.pdf" },
+  { year: "2023–24", url: finFY202324.url, file: "Delhi-House-Society-Audited-Financial-Statements-FY-2023-24.pdf" },
+  { year: "2022–23", url: finFY202223.url, file: "Delhi-House-Society-Audited-Financial-Statements-FY-2022-23.pdf" },
+  { year: "2021–22", url: finFY202122.url, file: "Delhi-House-Society-Audited-Financial-Statements-FY-2021-22.pdf" },
+  { year: "2020–21", url: finFY202021.url, file: "Delhi-House-Society-Audited-Financial-Statements-FY-2020-21.pdf" },
+  { year: "2019–20", url: finFY201920.url, file: "Delhi-House-Society-Audited-Financial-Statements-FY-2019-20.pdf" },
+];
+
+const earlierStatements = [
+  { year: "2018–19", url: "https://delhihouse.org/wp-content/uploads/2021/05/Delhi-House-Society-Audited-Financial-Statements-Year-Ended-March-31-2019.pdf" },
+  { year: "2017–18", url: "https://delhihouse.org/wp-content/uploads/2019/05/Delhi-House-Society-Audited-Financial-Statements-Year-Ended-March-31-2018.pdf" },
+  { year: "2016–17", url: "https://delhihouse.org/wp-content/uploads/2018/05/Delhi-House-Society-Audited-Financial-Statements-Year-Ended-March-31-2017.pdf" },
+  { year: "2015–16", url: "https://delhihouse.org/wp-content/uploads/2018/05/Delhi-House-Society-Audited-Financial-Statements-Year-Ended-March-31-2016.pdf" },
+  { year: "2014–15", url: "https://delhihouse.org/wp-content/uploads/2018/05/Delhi-House-Society-Audited-Financial-Statements-Year-Ended-March-31-2015.pdf" },
+  { year: "2013–14", url: "https://delhihouse.org/wp-content/uploads/2018/05/Delhi-House-Society-Audited-Financial-Statements-Year-Ended-March-31-2014.pdf" },
+  { year: "2012–13", url: "https://delhihouse.org/wp-content/uploads/2018/05/Delhi-House-Society-Audited-Financial-Statements-Year-Ended-March-31-2013.pdf" },
+  { year: "2011–12", url: "https://delhihouse.org/wp-content/uploads/2018/05/Delhi-House-Society-Audited-Financial-Statements-Year-Ended-March-31-2012.pdf" },
 ];
 
 const UPI_ID = "9311968001@okbizaxis";
@@ -219,7 +231,10 @@ const DonatePage = () => {
       {/* Audited Financial Statements Section */}
       <section className="py-6 bg-muted/30">
         <div className="container-custom section-padding">
-          <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-8 text-center">Audited Financial Statements</h2>
+          <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-3 text-center">Audited Financial Statements</h2>
+          <p className="text-muted-foreground text-center max-w-2xl mx-auto mb-8">
+            Download the audited financial statements of the Society for each financial year.
+          </p>
           
           <div className="max-w-4xl mx-auto">
             <div className="grid sm:grid-cols-2 md:grid-cols-3 gap-4">
@@ -227,13 +242,29 @@ const DonatePage = () => {
                 <a
                   key={statement.year}
                   href={statement.url}
-                  download={`Delhi-House-Society-Audited-Financial-Statements-Year-Ended-March-31-${statement.year}.pdf`}
+                  download={statement.file}
                   className="flex items-center gap-3 p-4 bg-card rounded-lg border border-border hover:border-primary/50 hover:bg-primary/5 transition-all group"
                 >
                   <FileText className="h-5 w-5 text-primary flex-shrink-0" />
                   <span className="text-foreground group-hover:text-primary transition-colors">
-                    Year Ended March 31, {statement.year}
+                    Financial Year {statement.year}
                   </span>
+                </a>
+              ))}
+            </div>
+
+            <p className="text-sm font-medium text-muted-foreground mt-8 mb-3">Earlier statements</p>
+            <div className="flex flex-wrap gap-x-6 gap-y-2">
+              {earlierStatements.map((statement) => (
+                <a
+                  key={statement.year}
+                  href={statement.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-sm text-muted-foreground hover:text-primary hover:underline inline-flex items-center gap-1.5"
+                >
+                  <FileText className="h-3.5 w-3.5 flex-shrink-0" />
+                  Financial Year {statement.year}
                 </a>
               ))}
             </div>
