@@ -49,10 +49,10 @@ const Stories = () => {
       imageCaption: "",
       content: [
         "When Suresh K first arrived in India from Nepal, he was just another young man looking for work. But life took a hard turn. Living on the streets, he fell seriously ill with tuberculosis. By the time help reached him, he was unconscious. That help came in the form of Ton, the founder of Sewa Ashram, who took him in and made sure he received the full course of TB treatment. With care and time, Suresh slowly recovered.",
-        "By 1998, just a year after regaining his strength, he began helping other patients at the ashram. He slowly took on more responsibility, accompanying people to the TB hospital, making sure they got their medicine and follow-up care, and offering the kind of support he had once needed himself.",
-        "In 2001, Suresh married Satya at the ashram. Theirs was the first staff wedding in the community, and it marked a new beginning. They built a life of faith and service, raising two sons, Amrit and Anmol and later, opening their hearts to more children. In 2009, they started a home for orphans in Delhi, known as the Family House. Today, they care for ten children who call Suresh \"Papa\" and go to school under his and Satya's guidance.",
-        "Despite his many responsibilities, Suresh remains deeply committed to the ashram. He arrives at 9:30 AM and stays till evening, sitting with the sick, checking on treatments, offering calm, steady support where it's needed most.",
-        "Suresh's life speaks for itself. From someone who once needed help, he has become someone others rely on. It's not a dramatic story, it's a simple one, lived out with consistency, care, and deep love for the people around him."
+        "By 1998, just a year after regaining his strength, he began helping other patients at the Ashram. He slowly took on more responsibility, accompanying people to the TB hospital, making sure they got their medicine and follow-up care, and offering the kind of support he had once needed himself.",
+        "In 2001, Suresh married Satya at the Ashram. Theirs was the first staff wedding in the community, and it marked a new beginning. Together, they built a life rooted in faith, family and service, raising their two sons, Amrit and Anmol, and extending care and compassion to those around them.",
+        "Suresh continues to work at the Ashram, where he is a familiar and dependable presence. He arrives every day on time and stays until evening, spending time with patients, checking on their treatment and offering reassurance and support.",
+        "From someone who once needed help, he has become a steady source of strength for others, living out his commitment through quiet, everyday acts of care."
       ],
       quote: "From being cared for to caring for others, Suresh's life is built on quiet acts of love and responsibility."
     },
