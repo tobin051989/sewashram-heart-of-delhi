@@ -23,17 +23,6 @@ const financialStatements = [
   { year: "2019–20", url: finFY201920.url, file: "Delhi-House-Society-Audited-Financial-Statements-FY-2019-20.pdf" },
 ];
 
-const earlierStatements = [
-  { year: "2018–19", url: "https://delhihouse.org/wp-content/uploads/2021/05/Delhi-House-Society-Audited-Financial-Statements-Year-Ended-March-31-2019.pdf" },
-  { year: "2017–18", url: "https://delhihouse.org/wp-content/uploads/2019/05/Delhi-House-Society-Audited-Financial-Statements-Year-Ended-March-31-2018.pdf" },
-  { year: "2016–17", url: "https://delhihouse.org/wp-content/uploads/2018/05/Delhi-House-Society-Audited-Financial-Statements-Year-Ended-March-31-2017.pdf" },
-  { year: "2015–16", url: "https://delhihouse.org/wp-content/uploads/2018/05/Delhi-House-Society-Audited-Financial-Statements-Year-Ended-March-31-2016.pdf" },
-  { year: "2014–15", url: "https://delhihouse.org/wp-content/uploads/2018/05/Delhi-House-Society-Audited-Financial-Statements-Year-Ended-March-31-2015.pdf" },
-  { year: "2013–14", url: "https://delhihouse.org/wp-content/uploads/2018/05/Delhi-House-Society-Audited-Financial-Statements-Year-Ended-March-31-2014.pdf" },
-  { year: "2012–13", url: "https://delhihouse.org/wp-content/uploads/2018/05/Delhi-House-Society-Audited-Financial-Statements-Year-Ended-March-31-2013.pdf" },
-  { year: "2011–12", url: "https://delhihouse.org/wp-content/uploads/2018/05/Delhi-House-Society-Audited-Financial-Statements-Year-Ended-March-31-2012.pdf" },
-];
-
 const UPI_ID = "9311968001@okbizaxis";
 
 const CopyUpiButton = () => {
@@ -249,22 +238,6 @@ const DonatePage = () => {
                   <span className="text-foreground group-hover:text-primary transition-colors">
                     Financial Year {statement.year}
                   </span>
-                </a>
-              ))}
-            </div>
-
-            <p className="text-sm font-medium text-muted-foreground mt-8 mb-3">Earlier statements</p>
-            <div className="flex flex-wrap gap-x-6 gap-y-2">
-              {earlierStatements.map((statement) => (
-                <a
-                  key={statement.year}
-                  href={statement.url}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="text-sm text-muted-foreground hover:text-primary hover:underline inline-flex items-center gap-1.5"
-                >
-                  <FileText className="h-3.5 w-3.5 flex-shrink-0" />
-                  Financial Year {statement.year}
                 </a>
               ))}
             </div>
