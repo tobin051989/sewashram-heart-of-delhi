@@ -6,6 +6,7 @@ import sureshKImg from "@/assets/stories/suresh-k.jpeg";
 import sureshKumarFamilyImg from "@/assets/stories/suresh-kumar-family.jpg";
 import radhaImg from "@/assets/stories/radha.jpeg";
 import narenderSinghImg from "@/assets/stories/narender-singh.jpg";
+import sashiMohanImg from "@/assets/stories/sashi-mohan.jpg";
 
 const Stories = () => {
   const stories = [
@@ -98,6 +99,24 @@ const Stories = () => {
         "Looking ahead, Narender dreams of starting his own business with the skills he has gained. Until then, he remains dedicated to his work at the Ashram, continuing to learn and grow. And if you ever visit Sewa Ashram, don't hesitate to challenge him to a game of carom - he's always up for it!"
       ],
       quote: "If I'm feeling low, I take time to reflect and regain my strength."
+    },
+    {
+      id: 7,
+      title: "When the World Became Visible Again",
+      name: "Sashi Mohan",
+      images: [sashiMohanImg],
+      imageCaption: "",
+      content: [
+        "\u201cI can see.\u201d Three simple words that marked a moment of immense happiness and the beginning of a new chapter for Sashi Mohan.",
+        "For two years, Sashi Mohan lived without sight in both eyes. At Sewa Ashram, he experienced the world through familiar voices, sounds and the presence of those around him. He could recognize people and navigate his surroundings through his other senses, but could no longer see their faces, the colors around him or the world beyond his immediate reach.",
+        "But his story did not end there. With medical care and the efforts of those who stood by him, arrangements were made for surgery on both his eyes, giving him the opportunity to regain his sight.",
+        "And then came the moment everyone had been hoping for. Sashi could see again. The people whose voices he had come to recognize, his familiar surroundings and the world around him were visible once more.",
+        "When he spoke about the experience, he said something so simple, yet so powerful: \u201cI can see.\u201d Behind those words were two years of living without sight, the uncertainty of what lay ahead and the joy of seeing again. Things that may seem ordinary to most of us had become extraordinary for Sashi.",
+        "His journey reminds us how much we take for granted: the ability to see a familiar face, watch the changing sky and simply take in the world around us. For Sashi, seeing again means experiencing familiar things in an entirely new way and rediscovering the world around him.",
+        "At Sewa Ashram, stories like Sashi\u2019s remind us why care, compassion and timely medical support matter so much. Sometimes, making a difference means helping someone regain something the rest of us rarely stop to appreciate.",
+        "And sometimes, three simple words say it all. \u201cI can see.\u201d"
+      ],
+      quote: "I can see."
     }
   ];
 
