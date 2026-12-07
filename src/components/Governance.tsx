@@ -10,6 +10,7 @@ import sumitChetty from "@/assets/board/sumit-chetty.jpeg";
 import estherGhosh from "@/assets/board/esther-ghosh.jpg";
 import samirDeokuliar from "@/assets/board/samir-deokuliar.jpg";
 import ektaJohn from "@/assets/board/ekta-john.jpeg";
+import nChristina from "@/assets/board/n-christina.jpg";
 
 interface BoardMember {
   name: string;
@@ -104,9 +105,9 @@ const Governance = () => {
     { 
       name: "N. Christina", 
       role: "Board Member",
-      image: null,
+      image: nChristina,
       linkedin: null,
-      imageStyle: "",
+      imageStyle: "scale-[1.15] object-[center_22%]",
       bio: []
     },
   ];
