@@ -226,13 +226,13 @@ const DonatePage = () => {
           </p>
           
           <div className="max-w-4xl mx-auto">
-            <div className="grid sm:grid-cols-2 md:grid-cols-3 gap-4">
+            <div className="flex flex-wrap justify-center gap-4">
               {financialStatements.map((statement) => (
                 <a
                   key={statement.year}
                   href={statement.url}
                   download={statement.file}
-                  className="flex items-center gap-3 p-4 bg-card rounded-lg border border-border hover:border-primary/50 hover:bg-primary/5 transition-all group"
+                  className="flex items-center gap-3 p-4 bg-card rounded-lg border border-border hover:border-primary/50 hover:bg-primary/5 transition-all group w-full sm:w-[calc(50%-0.5rem)] md:w-[calc(33.333%-0.67rem)]"
                 >
                   <FileText className="h-5 w-5 text-primary flex-shrink-0" />
                   <span className="text-foreground group-hover:text-primary transition-colors">
