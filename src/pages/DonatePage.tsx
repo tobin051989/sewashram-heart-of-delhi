@@ -108,7 +108,7 @@ const DonatePage = () => {
             
             <div className="flex flex-col sm:flex-row sm:flex-wrap items-start sm:items-center gap-3 sm:gap-4 p-4 bg-card rounded-lg border border-border">
               <span className="text-foreground font-medium">For any queries:</span>
-              <a href="mailto:office@delhihouse.org" className="flex items-center gap-2 text-primary hover:underline text-sm sm:text-base break-all">
+              <a href="mailto:office@delhihouse.org" className="flex items-center gap-2 text-primary hover:underline text-sm sm:text-base break-words">
                 <Mail className="h-4 w-4 flex-shrink-0" />
                 office@delhihouse.org
               </a>
@@ -186,7 +186,7 @@ const DonatePage = () => {
                   <p>
                     <span className="font-semibold">1. GERMAN + SWISS RESIDENTS (EUR/CHF):</span>{" "}
                     Go to{" "}
-                    <a href="https://delhihouse.de/mithelfen#spenden" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline break-all">
+                    <a href="https://delhihouse.de/mithelfen#spenden" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline break-words">
                       https://delhihouse.de/mithelfen#spenden
                     </a>{" "}
                     for instructions on how to make tax deductible donations.
@@ -198,7 +198,7 @@ const DonatePage = () => {
                   <p>
                     <span className="font-semibold">3. AUSTRALIAN RESIDENTS (AUD):</span>{" "}
                     Go to the webpage of our partner{" "}
-                    <a href="https://interserve.org.au/give/" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline break-all">
+                    <a href="https://interserve.org.au/give/" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline break-words">
                       Interserve Australia
                     </a>{" "}
                     and select "Interserve worker or Project" in the "I would like to give" drop down, enter the Recipient Number 1299.82 and "Delhi House Society". Select "Once-off" or "Regularly" in the Type of giving space and then the required information is provided/asked for, depending on choices made. Giving can be via credit/debit card, bank transfer or cheque.
@@ -206,7 +206,7 @@ const DonatePage = () => {
                   <p>
                     <span className="font-semibold">4. Other countries:</span>{" "}
                     Please contact us at{" "}
-                    <a href="mailto:office@delhihouse.org" className="text-primary hover:underline break-all">
+                    <a href="mailto:office@delhihouse.org" className="text-primary hover:underline break-words">
                       office@delhihouse.org
                     </a>
                   </p>
