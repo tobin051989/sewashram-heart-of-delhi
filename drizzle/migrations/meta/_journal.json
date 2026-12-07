@@ -15,6 +15,13 @@
       "when": 1789621627751,
       "tag": "0001_add_newsletter_email_design",
       "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1796627716894,
+      "tag": "0002_tighten_contacts_subscribe_policy",
+      "breakpoints": true
     }
   ]
 }
